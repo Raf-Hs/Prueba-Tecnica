@@ -1,0 +1,7 @@
+{
+  "name": "mi-crud",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
